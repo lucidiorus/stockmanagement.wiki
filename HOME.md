@@ -1,4 +1,4 @@
-# Stockmanagement wiki!
+# Stock Management Rest Microservice wiki!
 
 This project contains a Stock Management application for products built as a Rest Microservice. To build the project has been used Spring Boot. The dependencies of the project are managed with maven and are included in the pom.xml file.
 
