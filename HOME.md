@@ -9,7 +9,7 @@ Donwload the project from git into a system folder. Enter into the root folder "
 
 This command check all the test, build the project and give the results of the process
 
-If the test has passed and the build was successful, go to the "target" folder and run the next command "java -jar
+If the test has passed and the build was successful, go to the "target" folder and run the next command "java -jar stockmanagement-0.0.1-SNAPSHOT.jar"
 
 **C:\stockmanagement-master\target>java -jar stockmanagement-0.0.1-SNAPSHOT.jar**
 
